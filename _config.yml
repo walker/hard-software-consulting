@@ -1,0 +1,9 @@
+title: HARD Software Consulting
+description: A focused cyber readiness sprint for small governments.
+url: "https://walker.github.io"
+baseurl: "/hard-software-consulting"
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

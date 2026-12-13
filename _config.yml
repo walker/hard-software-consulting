@@ -1,6 +1,6 @@
 title: HARD Software Consulting
 description: A focused cyber readiness sprint for small governments.
-url: "https://www.hardworking.life"
+url: "https://hardworking.life"
 baseurl: ""
 exclude:
   - Gemfile

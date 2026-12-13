@@ -1,7 +1,7 @@
 title: HARD Software Consulting
 description: A focused cyber readiness sprint for small governments.
-url: "https://walker.github.io"
-baseurl: "/hard-software-consulting"
+url: "https://www.hardworking.life"
+baseurl: ""
 exclude:
   - Gemfile
   - Gemfile.lock

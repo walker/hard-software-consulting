@@ -1,0 +1,126 @@
+/*
+  Friendly & approachable theme.
+  Layered on top of style.css: soft colors, rounded shapes, warm and plain-spoken.
+  Load with ?style=friendly.
+*/
+:root {
+  --ink: #23324a;
+  --muted: #55627a;
+  --paper: #fffaf3;
+  --cream: #fff0de;
+  --lime: #ffd36b;
+  --line: #ece1d2;
+  --coral: #e2644d;
+  --sky: #dcecf8;
+  --mint: #dcf1e4;
+  --radius: 20px;
+  --serif: ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", "Segoe UI", system-ui, sans-serif;
+  --sans: ui-rounded, "SF Pro Rounded", "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+body { background: var(--paper); line-height: 1.6; }
+:focus-visible { outline: 3px solid var(--coral); border-radius: 8px; }
+
+/* Header */
+.site-header { background: var(--paper); border-bottom: 0; }
+.brand-mark { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--coral); color: white; font-size: 24px; letter-spacing: -2px; }
+.brand-mark span { color: var(--lime); }
+.brand-text { letter-spacing: .06em; }
+.brand-text span { letter-spacing: .1em; }
+nav a { font-size: 14px; font-weight: 600; }
+nav .nav-cta { border: 0; border-radius: 999px; background: var(--ink); color: white; padding: 13px 22px; }
+nav .nav-cta:hover { background: var(--coral); text-decoration: none; }
+
+/* Type: friendlier headings, softer eyebrows. */
+h1, h2 { font-family: var(--serif); font-weight: 700; letter-spacing: -.03em; }
+h1 { line-height: 1.04; }
+h1 em, h2 em { font-style: normal; color: var(--coral); }
+.eyebrow { display: inline-flex; padding: 6px 14px; border-radius: 999px; background: var(--sky); font-size: 11px; letter-spacing: .08em; }
+.eyebrow-line { flex-basis: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--coral); }
+
+/* Hero */
+.hero { background: linear-gradient(160deg, var(--cream) 0%, #ffe7d6 55%, var(--sky) 100%); }
+.hero-lede { color: var(--muted); font-size: 19px; line-height: 1.65; }
+.button { border-radius: 999px; padding: 0 26px; font-size: 15px; font-weight: 700; }
+.button-dark { background: #c4513b; box-shadow: 0 6px 16px rgba(226, 100, 77, .3); }
+.button-dark:hover { background: #a8412d; }
+.text-link { font-size: 15px; }
+.hero-footer { border-top: 0; color: var(--muted); font-size: 11px; letter-spacing: .06em; }
+
+/* Brief card: a welcoming card instead of a dark panel. */
+.brief-card { background: white; color: var(--ink); border-radius: 28px; box-shadow: 0 18px 40px rgba(35, 50, 74, .12); }
+.brief-top, .brief-label, .brief-facts span { color: var(--muted); letter-spacing: .08em; }
+.brief-number { color: var(--coral); }
+.icon-ring { border: 0; background: var(--cream); }
+.icon-ring::after { inset: 16px; border: 0; background: var(--lime); }
+.icon-center { position: relative; color: var(--ink); font-size: 0; }
+.icon-center::before { content: "☺"; font-size: 42px; }
+.brief-card h2 { letter-spacing: -.02em; }
+.brief-facts { gap: 10px; border-top: 0; padding-top: 0; }
+.brief-facts > div { padding: 12px 14px; border-radius: 14px; background: var(--mint); }
+.brief-facts strong { font-size: 14px; }
+
+/* Sections */
+.section h2 { letter-spacing: -.03em; }
+.section-index { color: var(--muted); letter-spacing: .06em; }
+.intro-content > p, .section-lede { font-size: 17px; }
+.intro-note { padding: 22px; border: 0; border-radius: var(--radius); background: var(--mint); }
+.note-icon { border: 0; background: white; color: var(--coral); }
+
+/* Focus: individual cards with friendly numbered badges. */
+.focus { background: var(--cream); }
+.focus-grid { gap: 16px; border: 0; }
+.focus-item, .focus-item + .focus-item { padding: 24px 22px; border: 0; border-radius: var(--radius); background: white; box-shadow: 0 6px 18px rgba(35, 50, 74, .07); }
+.item-number { display: grid; place-items: center; width: 38px; height: 38px; margin-bottom: 22px; border-radius: 50%; background: var(--sky); color: var(--ink); font-size: 13px; font-weight: 700; letter-spacing: 0; }
+.focus-item:nth-child(2) .item-number, .focus-item:nth-child(5) .item-number { background: var(--mint); }
+.focus-item:nth-child(3) .item-number { background: #ffe3a3; }
+.focus-item:nth-child(4) .item-number { background: #ffd9cf; }
+.focus-item p, .deliverable-list p, .scope-details p { font-size: 14px; }
+.tabletop { border-radius: var(--radius); background: var(--ink); color: white; }
+.tabletop .eyebrow { background: rgba(255, 255, 255, .12); color: white; }
+.tabletop h3 { font-weight: 700; }
+.tabletop p:last-child { color: #d3dbe8; }
+.tabletop-symbol { color: var(--lime); }
+
+/* Deliverables */
+.deliverable-list { display: grid; gap: 14px; border: 0; }
+.deliverable-list article { align-items: center; padding: 22px; border: 0; border-radius: var(--radius); background: var(--sky); }
+.deliverable-list article:nth-child(2) { background: var(--mint); }
+.deliverable-list article > span:first-child { color: var(--coral); font-size: 14px; font-weight: 700; }
+
+/* Scope */
+.scope { background: var(--paper); }
+.scope-details > div, .scope-details .scope-boundary { margin-bottom: 16px; padding: 24px; border: 0; border-radius: var(--radius); background: white; box-shadow: 0 6px 18px rgba(35, 50, 74, .07); }
+.scope-details li::before { content: "✓"; display: inline-grid; place-items: center; width: 22px; height: 22px; margin-right: 12px; border-radius: 50%; background: var(--mint); font-size: 12px; font-weight: 700; }
+.price { display: inline-block; padding: 22px 28px; border-radius: var(--radius); background: var(--lime); }
+.price span { letter-spacing: .08em; }
+.price strong { font-weight: 700; }
+.price p { margin: 0; color: var(--ink); }
+
+/* Contact */
+.contact { background: var(--ink); }
+.contact .eyebrow { background: rgba(255, 255, 255, .12); }
+.contact-copy > p:not(.eyebrow), .form-note { color: #d3dbe8; }
+.contact-email { color: var(--lime); }
+.contact-form { border: 0; border-radius: 28px; background: white; color: var(--ink); }
+.contact-form .form-note { color: var(--muted); }
+.form-heading { letter-spacing: .08em; color: var(--coral); }
+.field label { font-size: 14px; }
+.field input, .field textarea { padding: 13px 16px; border: 2px solid var(--line); border-radius: 14px; background: var(--paper); color: var(--ink); }
+.field input:focus, .field textarea:focus { border-color: var(--coral); }
+.button-light { background: #c4513b; color: white; }
+.button-light:hover { background: #a8412d; }
+
+/* Footer */
+.site-footer { background: var(--paper); color: var(--muted); }
+.footer-inner { letter-spacing: .06em; font-size: 11px; }
+
+@media (max-width: 900px) {
+  .focus-item, .focus-item + .focus-item, .focus-item:nth-child(even) { border: 0; padding: 22px 18px; }
+}
+
+@media (max-width: 650px) {
+  nav .nav-cta { white-space: nowrap; padding: 12px 14px; }
+  .brand-mark { width: 40px; height: 40px; font-size: 20px; }
+  .focus-grid { grid-template-columns: 1fr; }
+}

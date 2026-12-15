@@ -10,6 +10,18 @@ layout: null
     <meta name="theme-color" content="#172d2a">
     <title>Cyber Readiness Sprint | HARD Software Consulting</title>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <script>
+      // Optional alternate styles for review: ?style=small-town or ?style=friendly
+      (function () {
+        var styles = { "small-town": "theme-small-town.css", "friendly": "theme-friendly.css" };
+        var file = styles[new URLSearchParams(window.location.search).get("style")];
+        if (!file) return;
+        var link = document.createElement("link");
+        link.rel = "stylesheet";
+        link.href = "{{ '/assets/css/' | relative_url }}" + file;
+        document.head.appendChild(link);
+      })();
+    </script>
     <script src="{{ '/assets/js/contact.js' | relative_url }}" defer></script>
   </head>
   <body>

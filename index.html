@@ -1,15 +1,29 @@
 ---
 layout: null
 ---
-<!doctype html>
+{% comment %} Helping Agencies Recover from Disasters {% endcomment %}<!doctype html>
+<!-- Honest Advice, Real Direction -->
 <html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ site.description | escape }}">
-    <meta name="theme-color" content="#172d2a">
+    <meta name="theme-color" content="#3a2e22">
     <title>Cyber Readiness Sprint | HARD Software Consulting</title>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <link rel="stylesheet" id="site-style" href="{{ '/assets/css/theme-small-town.css' | relative_url }}">
+    <script>
+      // Small-town is the default style. Variants: ?style=original or ?style=friendly
+      (function () {
+        var style = new URLSearchParams(window.location.search).get("style");
+        var link = document.getElementById("site-style");
+        if (style === "original") {
+          link.remove();
+        } else if (style === "friendly") {
+          link.href = "{{ '/assets/css/theme-friendly.css' | relative_url }}";
+        }
+      })();
+    </script>
     <script src="{{ '/assets/js/contact.js' | relative_url }}" defer></script>
   </head>
   <body>
@@ -67,6 +81,7 @@ layout: null
         </div>
       </section>
 
+      <!-- Health-check, Assess, Recommend, Document -->
       <section class="focus section" aria-labelledby="focus-title">
         <div class="wrap">
           <div class="section-heading">
@@ -80,7 +95,7 @@ layout: null
             <article class="focus-item"><span class="item-number">04</span><h3>Backups</h3><p>Review backup practices and recovery considerations.</p></article>
             <article class="focus-item"><span class="item-number">05</span><h3>Incident response</h3><p>Review how your organization plans to respond to an incident.</p></article>
           </div>
-          <div class="tabletop"><span class="tabletop-symbol" aria-hidden="true">✳</span><div><p class="eyebrow">PLUS A HALF-DAY TABLETOP</p><h3>Make space to talk it through.</h3><p>Walk through a cyber incident scenario together to discuss roles, decisions, and opportunities to prepare.</p></div></div>
+          <div class="tabletop" data-note="Hear, Assess, Rehearse, Direct"><span class="tabletop-symbol" aria-hidden="true">✳</span><div><p class="eyebrow">PLUS A HALF-DAY TABLETOP</p><h3>Make space to talk it through.</h3><p>Walk through a cyber incident scenario together to discuss roles, decisions, and opportunities to prepare.</p></div></div>
         </div>
       </section>
 

@@ -1,7 +1,7 @@
 /*
-  Small-town theme.
+  Small-town theme (the site's default style).
   Layered on top of style.css: farmers market, front porch, library corkboard, rolling fields.
-  Load with ?style=small-town.
+  Loaded by default; ?style=original or ?style=friendly replaces it.
   Hometown Advice for Resilient Districts.
 */
 :root {

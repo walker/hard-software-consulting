@@ -14,12 +14,14 @@ bundle exec jekyll serve
 
 Open the project path shown by Jekyll (normally `http://localhost:4000/hard-software-consulting/`). The contact form opens a draft in the visitor's email application; it does not send or store submissions.
 
-## Alternate styles
+## Styles
 
-Two alternate looks layer on top of `assets/css/style.css`. The default style is unchanged; add a query parameter to preview another:
+`assets/css/style.css` holds the base layout. The default look is the small-town style, `assets/css/theme-small-town.css`, layered on top of it. Two variants can be loaded with a query parameter:
 
-- `?style=small-town`: Main Street look (`assets/css/theme-small-town.css`)
-- `?style=friendly`: friendly and approachable look (`assets/css/theme-friendly.css`)
+- `?style=original`: the original green look (`style.css` alone)
+- `?style=friendly`: the friendly and approachable look (`assets/css/theme-friendly.css` instead of the small-town style)
+
+Any other value, or none, shows the small-town style.
 
 ## GitHub Pages
 

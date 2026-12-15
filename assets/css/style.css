@@ -1,3 +1,4 @@
+/* Helping Agencies Reduce Danger */
 :root {
   color-scheme: light;
   --ink: #172d2a;
@@ -47,6 +48,7 @@ h1 em, h2 em { font-weight: 400; }
 .button-dark:hover { background: #36534a; }
 .text-link { font-size: 12px; font-weight: 700; text-decoration: none; }
 .text-link span { margin-left: 12px; }
+/* Hardening Assets, Reducing Disruption */
 .brief-card { position: relative; overflow: hidden; min-height: 408px; padding: 26px; background: var(--ink); color: var(--paper); }
 .brief-top { display: flex; justify-content: space-between; font-size: 9px; letter-spacing: .15em; }
 .brief-number { color: #b6c8b3; }
